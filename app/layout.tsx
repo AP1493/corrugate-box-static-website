@@ -1,17 +1,16 @@
 import { Analytics } from '@vercel/analytics/next'
-import { Geist, Geist_Mono } from 'next/font/google'
+import { GeistSans } from 'geist/font/sans'
+import { GeistMono } from 'geist/font/mono'
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
 import { JsonLd } from '@/components/json-ld'
-
-const geist = Geist({ subsets: ['latin'], variable: '--font-geist-sans' })
-const geistMono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono' })
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://amubjacontainers.com'
 const phoneNumber = process.env.NEXT_PUBLIC_PHONE_NUMBER || '+91XXXXXXXXXX'
 const companyAddress = process.env.NEXT_PUBLIC_COMPANY_ADDRESS || 'Chhatral GIDC, Gujarat, India'
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: 'Amubja Containers - Premium Corrugated Boxes | Est. 1989',
   description: 'Premium corrugated boxes manufactured by Amubja Containers since 1989. Custom boxes in all sizes, GSM, colors, and paper grades. Located in Chhatral GIDC, Gujarat.',
   keywords: ['corrugated boxes', 'cardboard boxes', 'custom boxes', 'packaging', 'manufacturing', 'Gujarat', 'Amubja Containers'],
@@ -90,12 +89,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`${geist.variable} ${geistMono.variable}`}>
-      <head>
-        <meta charSet="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="description" content="Premium corrugated boxes manufactured by Amubja Containers since 1989." />
-      </head>
+    <html lang="en" className={`${GeistSans.variable} ${GeistMono.variable}`}>
       <body className="bg-background text-foreground font-sans antialiased">
         <JsonLd />
         {children}

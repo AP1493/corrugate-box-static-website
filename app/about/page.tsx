@@ -1,4 +1,4 @@
-'use client'
+'use server'
 
 import { motion } from 'framer-motion'
 import Image from 'next/image'
@@ -6,7 +6,7 @@ import Header from '@/components/header'
 import Footer from '@/components/footer'
 import FloatingButtons from '@/components/floating-buttons'
 import SectionDivider from '@/components/section-divider'
-import { Users, Briefcase, Heart, Target, Trophy, Globe } from 'lucide-react'
+import { Users, Heart, Target, Trophy, Globe } from 'lucide-react'
 
 const containerVariants = {
   hidden: { opacity: 0 },
@@ -98,6 +98,7 @@ export default function About() {
                 src="/mainlook.png"
                 alt="Manufacturing Facility"
                 fill
+                sizes="(min-width: 1024px) 50vw, 100vw"
                 className="object-cover"
                 quality={90}
               />

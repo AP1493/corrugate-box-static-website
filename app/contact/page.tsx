@@ -83,7 +83,6 @@ export default function Contact() {
       }, 5000)
     } catch (err) {
       setError(err instanceof Error ? err.message : 'An error occurred')
-      console.error('[v0] Form submission error:', err)
     } finally {
       setIsLoading(false)
     }
