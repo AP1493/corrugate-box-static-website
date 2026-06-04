@@ -164,7 +164,7 @@ export default function Contact() {
                       <Icon className="w-6 h-6 text-primary" />
                     </div>
                     <div>
-                      <h3 className="text-lg font-bold mb-1">{item.title}</h3>
+                      <p className="text-lg font-bold mb-1">{item.title}</p>
                       <p className="text-neutral-400">{item.content}</p>
                     </div>
                   </div>
@@ -186,7 +186,7 @@ export default function Contact() {
                 <Clock className="w-6 h-6 text-primary" />
               </div>
               <div>
-                <h3 className="text-lg font-bold mb-3">Business Hours</h3>
+                <p className="text-lg font-bold mb-3">Business Hours</p>
                 <ul className="space-y-2 text-sm text-neutral-400">
                   <li>Monday: Closed</li>
                   <li>Tuesday - Sunday: 9:00 AM - 5:00 PM</li>

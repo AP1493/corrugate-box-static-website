@@ -8,6 +8,7 @@ import { JsonLd } from '@/components/json-ld'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://amubjacontainers.com'
 const phoneNumber = process.env.NEXT_PUBLIC_PHONE_NUMBER || '+91XXXXXXXXXX'
 const companyAddress = process.env.NEXT_PUBLIC_COMPANY_ADDRESS || 'Chhatral GIDC, Gujarat, India'
+const enableAnalytics = process.env.VERCEL === '1' || process.env.NEXT_PUBLIC_ENABLE_ANALYTICS === 'true'
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -92,8 +93,8 @@ export default function RootLayout({
     <html lang="en" className={`${GeistSans.variable} ${GeistMono.variable}`}>
       <body className="bg-background text-foreground font-sans antialiased">
         <JsonLd />
-        {children}
-        {process.env.NODE_ENV === 'production' && <Analytics />}
+        <main>{children}</main>
+        {enableAnalytics && <Analytics />}
       </body>
     </html>
   )

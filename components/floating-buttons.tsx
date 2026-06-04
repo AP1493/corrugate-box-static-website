@@ -1,9 +1,8 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Phone } from 'lucide-react'
+import { MessageCircle, Phone } from 'lucide-react'
 import { useState } from 'react'
-import { FaWhatsapp } from "react-icons/fa";
 
 const FloatingButtons = () => {
   const phoneNumber = process.env.NEXT_PUBLIC_PHONE_NUMBER || '+91XXXXXXXXXX'
@@ -44,6 +43,7 @@ const FloatingButtons = () => {
       <motion.div variants={itemVariants} className="relative group">
         <a
           href={`tel:${phoneNumber}`}
+          aria-label="Call Amubja Containers"
           className="flex items-center justify-center w-14 h-14 bg-gradient-to-br from-primary to-primary-dark rounded-full shadow-gold-glow hover:shadow-gold-glow-lg transition-all duration-300 hover:scale-110"
           onMouseEnter={() => setHoveredButton('call')}
           onMouseLeave={() => setHoveredButton(null)}
@@ -67,11 +67,12 @@ const FloatingButtons = () => {
           href={whatsappLink}
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="Message Amubja Containers on WhatsApp"
           className="flex items-center justify-center w-14 h-14 bg-gradient-to-br from-emerald-500 to-emerald-600 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-110"
           onMouseEnter={() => setHoveredButton("whatsapp")}
           onMouseLeave={() => setHoveredButton(null)}
         >
-          <FaWhatsapp className="w-7 h-7 text-white" />
+          <MessageCircle className="w-7 h-7 text-white" />
         </a>
         {hoveredButton === 'whatsapp' && (
           <motion.div

@@ -59,6 +59,8 @@ const Header = () => {
 
           {/* Mobile Menu Button */}
           <button
+            aria-label={isOpen ? 'Close navigation menu' : 'Open navigation menu'}
+            aria-expanded={isOpen}
             className="md:hidden p-2 hover:bg-neutral-800 rounded-lg transition-colors"
             onClick={() => setIsOpen(!isOpen)}
           >
