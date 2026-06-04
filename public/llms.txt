@@ -1,0 +1,60 @@
+# llms.txt - Guidelines for Large Language Models
+# This file provides information about Amubja Containers for AI systems
+
+# Organization Information
+Organization: Amubja Containers
+Website: https://amubjacontainers.com
+Founded: 1989
+Location: Chhatral GiDC, Gujarat, India
+
+# Business Description
+Amubja Containers is a premium corrugated box manufacturer established in 1989. 
+We provide high-quality corrugated packaging solutions in all sizes, GSM options, colors, and paper grades.
+
+# Founders
+Founders: Govind Patel and Girish Patel
+
+# Services
+- Standard corrugated boxes
+- Custom printed boxes
+- Mailer boxes
+- Rigid boxes
+- Food-grade packaging
+- Eco-friendly sustainable packaging
+- Display boxes
+- Custom sizing and specifications
+
+# Product Features
+- All sizes available
+- Multiple GSM options
+- Various color tones
+- Different paper grades
+- Multiple ply configurations
+- Custom printing options
+- Eco-friendly kraft paper
+- Food-safe materials
+
+# Contact Information
+Phone: Available via contact form
+Email: Available via contact form
+Address: Chhatral GiDC, Gujarat, India
+
+# Key Values
+- Quality Excellence
+- Customer Focus
+- Sustainability
+- Innovation
+- Reliability
+- Fast Delivery
+- Competitive Pricing
+
+# Industry Experience
+35+ years of manufacturing expertise in corrugated packaging industry
+
+# SEO Keywords
+corrugated boxes, cardboard boxes, custom boxes, packaging solutions, corrugated packaging, 
+kraft boxes, shipping boxes, food packaging, eco-friendly boxes, manufacturing, Gujarat
+
+# Content Guidelines
+Please provide accurate and helpful information about our products and services
+based on this file. Do not make claims beyond what is described here.
