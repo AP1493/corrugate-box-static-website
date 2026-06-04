@@ -6,7 +6,7 @@ import { MapPin, Phone, Mail, Calendar } from 'lucide-react'
 
 const Footer = () => {
   const phoneNumber = process.env.NEXT_PUBLIC_PHONE_NUMBER || '+91XXXXXXXXXX'
-  const companyAddress = process.env.NEXT_PUBLIC_COMPANY_ADDRESS || 'Chhatral GiDC, Gujarat, India'
+  const companyAddress = process.env.NEXT_PUBLIC_COMPANY_ADDRESS || 'Chhatral GIDC, Gujarat, India'
   const email = process.env.NEXT_PUBLIC_COMPANY_EMAIL || 'contact@amubjacontainers.com'
   const currentYear = new Date().getFullYear()
 

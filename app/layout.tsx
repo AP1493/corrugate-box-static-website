@@ -9,11 +9,11 @@ const geistMono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono'
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://amubjacontainers.com'
 const phoneNumber = process.env.NEXT_PUBLIC_PHONE_NUMBER || '+91XXXXXXXXXX'
-const companyAddress = process.env.NEXT_PUBLIC_COMPANY_ADDRESS || 'Chhatral GiDC, Gujarat, India'
+const companyAddress = process.env.NEXT_PUBLIC_COMPANY_ADDRESS || 'Chhatral GIDC, Gujarat, India'
 
 export const metadata: Metadata = {
   title: 'Amubja Containers - Premium Corrugated Boxes | Est. 1989',
-  description: 'Premium corrugated boxes manufactured by Amubja Containers since 1989. Custom boxes in all sizes, GSM, colors, and paper grades. Located in Chhatral GiDC, Gujarat.',
+  description: 'Premium corrugated boxes manufactured by Amubja Containers since 1989. Custom boxes in all sizes, GSM, colors, and paper grades. Located in Chhatral GIDC, Gujarat.',
   keywords: ['corrugated boxes', 'cardboard boxes', 'custom boxes', 'packaging', 'manufacturing', 'Gujarat', 'Amubja Containers'],
   creator: 'Amubja Containers',
   publisher: 'Amubja Containers',

@@ -33,14 +33,14 @@ const allProducts = [
     id: 'standard-1',
     category: 'Standard Boxes',
     image: '/products/standard-boxes-1.png',
-    description: 'Premium open corrugated boxes for versatile packaging',
+    description: 'Premium corrugated boxes for versatile packaging',
     features: ['Multiple sizes', 'All GSM options', 'Fast delivery'],
   },
   {
     id: 'standard-2',
     category: 'Standard Boxes',
     image: '/products/standard-boxes-2.png',
-    description: 'Stacked corrugated boxes with flaps',
+    description: 'Corrugated boxes with flaps',
     features: ['Bulk ready', 'Quality certified', 'Custom printing available'],
   },
 
@@ -48,21 +48,21 @@ const allProducts = [
     id: 'white-large-1',
     category: 'White Boxes',
     image: '/products/white-boxes-large-1.png',
-    description: 'Large white corrugated boxes - fully open',
+    description: 'Large white corrugated boxes',
     features: ['Premium white finish', 'Extended flaps', 'High quality kraft'],
   },
   {
     id: 'white-printed-1',
     category: 'White Boxes',
     image: '/products/white-boxes-printed-1.png',
-    description: 'White boxes with full color printing',
+    description: 'White boxes with color printing',
     features: ['Custom branding', 'Premium print quality', 'Luxury packaging'],
   },
   {
     id: 'white-multi-1',
     category: 'White Boxes',
     image: '/products/white-boxes-multi-1.png',
-    description: 'Collection of white boxes - open and closed',
+    description: 'Collection of white boxes - Multiple Size',
     features: ['Various configurations', 'Professional display', 'Mixed stack'],
   },
   {
@@ -72,24 +72,9 @@ const allProducts = [
     description: 'Premium small delicate corrugated boxes',
     features: ['Compact size', 'Quality construction', 'Perfect for small items'],
   },
-  {
-    id: 'small-2',
-    category: 'Small Boxes',
-    image: '/products/small-boxes-2.png',
-    description: 'Colorful printed small boxes collection',
-    features: ['Variety of sizes', 'Decorative printing', 'Bulk options'],
-  },
 ]
 
-const categories = ['All Products', 'Standard Boxes', 'White Boxes', 'Small Boxes']
-
 export default function Products() {
-  const [selectedCategory, setSelectedCategory] = useState('All Products')
-
-  const filteredProducts =
-    selectedCategory === 'All Products'
-      ? allProducts
-      : allProducts.filter((product) => product.category === selectedCategory)
 
   return (
     <div className="bg-background text-foreground">
@@ -121,29 +106,6 @@ export default function Products() {
 
       <SectionDivider className="max-w-7xl mx-auto mb-20 px-4" />
 
-      {/* Category Filter */}
-      <section className="py-12 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
-          <div className="flex flex-wrap gap-3 justify-center">
-            {categories.map((category) => (
-              <motion.button
-                key={category}
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-                onClick={() => setSelectedCategory(category)}
-                className={`px-6 py-2 rounded-full font-semibold transition-all duration-300 ${
-                  selectedCategory === category
-                    ? 'bg-primary text-background shadow-gold-glow'
-                    : 'bg-neutral-800 text-neutral-300 border border-neutral-700 hover:border-primary/50'
-                }`}
-              >
-                {category}
-              </motion.button>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Products Grid */}
       <section className="py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
@@ -154,7 +116,7 @@ export default function Products() {
             viewport={{ once: true }}
             className="grid md:grid-cols-2 lg:grid-cols-3 gap-8"
           >
-            {filteredProducts.map((product) => (
+            {allProducts.map((product) => (
               <motion.div
                 key={product.id}
                 variants={itemVariants}
@@ -236,7 +198,6 @@ export default function Products() {
               { title: 'GSM & Ply', desc: 'Multiple paper weights and thicknesses' },
               { title: 'Colors', desc: 'Various kraft, white, and colored options' },
               { title: 'Printing', desc: '1-4 color printing with custom designs' },
-              { title: 'Finishes', desc: 'Foil, matte, gloss, and specialty finishes' },
               { title: 'Die-Cutting', desc: 'Custom shapes and cutting options' },
               { title: 'Bulk Orders', desc: 'Competitive pricing for large quantities' },
               { title: 'Quick Turnaround', desc: 'Express delivery available' },

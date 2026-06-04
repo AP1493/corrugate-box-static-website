@@ -29,7 +29,7 @@ const itemVariants = {
 }
 
 export default function About() {
-  const companyAddress = process.env.NEXT_PUBLIC_COMPANY_ADDRESS || 'Chhatral GiDC, Gujarat, India'
+  const companyAddress = process.env.NEXT_PUBLIC_COMPANY_ADDRESS || 'Chhatral GIDC, Gujarat, India'
 
   return (
     <div className="bg-background text-foreground">
@@ -75,12 +75,12 @@ export default function About() {
                 Founded with Vision, <span className="text-primary">Built on Trust</span>
               </h2>
               <p className="text-lg text-neutral-300 leading-relaxed">
-                In 1989, Govind Patel and Girish Patel founded Amubja Containers with a simple mission: 
+                In 1989, G. S. Patel founded Amubja Containers with a simple mission: 
                 to deliver premium corrugated packaging solutions that businesses could rely on. 
                 What started as a small manufacturing unit has grown into a trusted name in the industry.
               </p>
               <p className="text-lg text-neutral-300 leading-relaxed">
-                Located in Chhatral GiDC, Gujarat, our state-of-the-art facility produces corrugated boxes 
+                Located in Chhatral GIDC, Gujarat, our state-of-the-art facility produces corrugated boxes 
                 in all sizes, GSM options, color tones, and paper grades. We combine traditional craftsmanship 
                 with modern technology to create packaging that protects, impresses, and performs.
               </p>
@@ -95,7 +95,7 @@ export default function About() {
               className="relative h-96 rounded-2xl overflow-hidden border border-neutral-700"
             >
               <Image
-                src="/products/heavy-duty-2.png"
+                src="/mainlook.png"
                 alt="Manufacturing Facility"
                 fill
                 className="object-cover"
@@ -135,15 +135,15 @@ export default function About() {
           >
             {[
               {
-                name: 'Govind Patel',
-                role: 'Co-Founder',
-                description: 'With over three decades of industry experience, Govind Patel brings vision and strategic leadership to Amubja Containers.',
-              },
-              {
                 name: 'Girish Patel',
                 role: 'Co-Founder',
                 description: 'Girish Patel\'s expertise in manufacturing operations ensures quality excellence across all production processes.',
               },
+              {
+                name: 'Govind Patel',
+                role: 'Co-Founder',
+                description: 'With over three decades of industry experience, Govind Patel brings vision and strategic leadership to Amubja Containers.',
+              }
             ].map((founder, index) => (
               <motion.div
                 key={index}
@@ -238,7 +238,7 @@ export default function About() {
             <div className="w-12 h-12 mx-auto mb-4 bg-primary/20 rounded-lg flex items-center justify-center">
               <Globe className="w-6 h-6 text-primary" />
             </div>
-            <h3 className="text-2xl font-bold mb-2">Chhatral GiDC, Gujarat</h3>
+            <h3 className="text-2xl font-bold mb-2">Chhatral GIDC, Gujarat</h3>
             <p className="text-neutral-300 mb-6">{companyAddress}</p>
             <p className="text-neutral-400">
               Strategically located in one of India's premier industrial corridors, 
@@ -275,7 +275,7 @@ export default function About() {
             {[
               { title: '35+ Years', description: 'Three decades of industry expertise and continuous improvement' },
               { title: '1000+ Clients', description: 'Trusted by businesses of all sizes across multiple sectors' },
-              { title: 'Quality Certified', description: 'Adherence to international manufacturing standards' },
+              { title: 'Affordable Prices', description: 'Adherence to provide affordable prices on bulk orders' },
               { title: 'Custom Solutions', description: 'All sizes, GSM, colors, grades, and ply options available' },
               { title: 'Fast Turnaround', description: 'Quick production without compromising on quality' },
               { title: 'Sustainable', description: 'Eco-friendly kraft paper and recyclable packaging' },

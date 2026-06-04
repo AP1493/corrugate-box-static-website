@@ -214,7 +214,7 @@ export default function Contact() {
               Send us a <span className="text-primary">Message</span>
             </h2>
             <p className="text-neutral-300">
-              Fill out the form below and we&apos;ll get back to you as soon as possible.
+              Fill out the form below and we will get back to you as soon as possible.
             </p>
           </motion.div>
 
@@ -339,7 +339,7 @@ export default function Contact() {
                 animate={{ opacity: 1, y: 0 }}
                 className="p-4 bg-emerald-500/20 border border-emerald-500/50 rounded-lg text-emerald-300 text-center"
               >
-                Thank you for your message! We&apos;ll contact you as soon as possible. Check your email for our response.
+                Thank you for your message! we will contact you as soon as possible. Check your email for our response.
               </motion.div>
             )}
           </motion.form>
@@ -373,7 +373,7 @@ export default function Contact() {
             {[
               {
                 q: 'What is the minimum order quantity?',
-                a: 'We accommodate orders of all sizes. Contact us with your specific requirements and we&apos;ll provide a custom quote.',
+                a: 'We accommodate orders of all sizes. Contact us with your specific requirements and we will provide a custom quote.',
               },
               {
                 q: 'What delivery timeframe can you offer?',
@@ -381,7 +381,7 @@ export default function Contact() {
               },
               {
                 q: 'Do you offer custom printing?',
-                a: 'Yes! We provide custom printing, foil finishes, and die-cutting options. Share your design and we&apos;ll provide recommendations.',
+                a: 'Yes! We provide custom printing and die-cutting options. Share your design and we will provide recommendations.',
               },
               {
                 q: 'What payment methods do you accept?',

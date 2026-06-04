@@ -5,14 +5,14 @@
 Organization: Amubja Containers
 Website: https://amubjacontainers.com
 Founded: 1989
-Location: Chhatral GiDC, Gujarat, India
+Location: Chhatral GIDC, Gujarat, India
 
 # Business Description
 Amubja Containers is a premium corrugated box manufacturer established in 1989. 
 We provide high-quality corrugated packaging solutions in all sizes, GSM options, colors, and paper grades.
 
 # Founders
-Founders: Govind Patel and Girish Patel
+Founders: G. S. Patel
 
 # Services
 - Standard corrugated boxes
@@ -37,7 +37,7 @@ Founders: Govind Patel and Girish Patel
 # Contact Information
 Phone: Available via contact form
 Email: Available via contact form
-Address: Chhatral GiDC, Gujarat, India
+Address: Chhatral GIDC, Gujarat, India
 
 # Key Values
 - Quality Excellence

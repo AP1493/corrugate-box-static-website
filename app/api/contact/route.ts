@@ -18,7 +18,7 @@ export async function POST(request: NextRequest) {
     const transporter = nodemailer.createTransport({
       host: process.env.SMTP_HOST,
       port: parseInt(process.env.SMTP_PORT || '465'),
-      secure: true, // Use TLS
+      secure: process.env.SMTP_PORT === '465',
       auth: {
         user: process.env.SMTP_USERNAME,
         pass: process.env.SMTP_PASSWORD,
@@ -31,7 +31,8 @@ export async function POST(request: NextRequest) {
     // Email content for admin
     const adminMailOptions = {
       from: process.env.SMTP_USERNAME,
-      to: process.env.SMTP_USERNAME, // Send to admin
+      to: process.env.COMPANY_RECEIVER_EMAIL || process.env.SMTP_USERNAME,
+      replyTo: email,
       subject: `New Contact Form Submission: ${subject || 'No Subject'}`,
       html: `
         <h2>New Inquiry from Amubja Containers Website</h2>
@@ -46,29 +47,7 @@ export async function POST(request: NextRequest) {
       `,
     }
 
-    // Email content for customer
-    const customerMailOptions = {
-      from: process.env.SMTP_USERNAME,
-      to: email,
-      subject: 'Thank you for contacting Amubja Containers',
-      html: `
-        <h2>Thank you, ${name}!</h2>
-        <p>We have received your inquiry and appreciate your interest in Amubja Containers.</p>
-        <p>Our team will review your message and get back to you as soon as possible.</p>
-        <hr>
-        <p><strong>Your Message Summary:</strong></p>
-        <p><strong>Subject:</strong> ${subject || 'No Subject'}</p>
-        <p><strong>Message:</strong></p>
-        <p>${message.replace(/\n/g, '<br>')}</p>
-        <hr>
-        <p>Best regards,<br><strong>Amubja Containers Team</strong></p>
-        <p><a href="https://amubjacontainers.com">Visit Our Website</a></p>
-      `,
-    }
-
-    // Send both emails
     await transporter.sendMail(adminMailOptions)
-    await transporter.sendMail(customerMailOptions)
 
     return NextResponse.json(
       { 

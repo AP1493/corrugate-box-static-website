@@ -70,7 +70,7 @@ export default function Home() {
 
                 <p className="text-lg text-neutral-300 text-balance leading-relaxed">
                   Amubja Containers delivers premium corrugated packaging solutions for businesses of all sizes. 
-                  Founded by Govind Patel and Girish Patel, we combine tradition with innovation to create 
+                  Founded by G. S. Patel, we combine tradition with innovation to create 
                   packaging that protects, impresses, and performs.
                 </p>
               </div>

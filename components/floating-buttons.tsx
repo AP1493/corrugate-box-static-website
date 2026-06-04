@@ -3,6 +3,7 @@
 import { motion } from 'framer-motion'
 import { Phone } from 'lucide-react'
 import { useState } from 'react'
+import { FaWhatsapp } from "react-icons/fa";
 
 const FloatingButtons = () => {
   const phoneNumber = process.env.NEXT_PUBLIC_PHONE_NUMBER || '+91XXXXXXXXXX'
@@ -67,12 +68,10 @@ const FloatingButtons = () => {
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center justify-center w-14 h-14 bg-gradient-to-br from-emerald-500 to-emerald-600 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-110"
-          onMouseEnter={() => setHoveredButton('whatsapp')}
+          onMouseEnter={() => setHoveredButton("whatsapp")}
           onMouseLeave={() => setHoveredButton(null)}
         >
-          <svg className="w-6 h-6 text-white fill-white" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-            <path d="M12 0C5.373 0 0 5.373 0 12c0 2.11.544 4.104 1.504 5.831L0 24l6.314-1.504A12 12 0 1112 0zm0 21.818c-2.038 0-3.968-.476-5.664-1.312l-.407-.203-4.216 1.006 1.006-4.216-.203-.407A9.818 9.818 0 1112 21.818zm5.14-7.345c-.281-.141-1.666-.823-1.925-.916-.259-.092-.448-.141-.636.141-.188.281-.729.916-.893 1.105-.164.188-.328.211-.609.07-.281-.141-1.186-.437-2.258-1.394-.835-.745-1.398-1.665-1.562-1.946-.164-.281-.017-.433.123-.572.126-.126.281-.328.421-.492.141-.164.188-.281.281-.469.092-.188.046-.352-.023-.492-.07-.141-.636-1.534-.871-2.099-.228-.537-.459-.464-.636-.472-.164-.008-.352-.008-.541-.008-.188 0-.492.07-.75.352-.259.281-.988.965-.988 2.351 0 1.387.988 2.729 1.129 2.918.141.188 1.998 3.055 4.853 4.282 1.946.844 2.716.542 3.209.406.493-.135 1.598-.652 1.823-1.282.226-.629.226-1.17.158-1.282-.069-.111-.257-.177-.538-.318z"/>
-          </svg>
+          <FaWhatsapp className="w-7 h-7 text-white" />
         </a>
         {hoveredButton === 'whatsapp' && (
           <motion.div
