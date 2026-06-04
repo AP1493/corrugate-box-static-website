@@ -128,6 +128,7 @@ export default function Home() {
                   src="/products/standard-boxes-1.png"
                   alt="Premium Corrugated Box"
                   fill
+                  sizes="(min-width: 1024px) 50vw, 100vw"
                   className="object-cover"
                   quality={90}
                   priority
@@ -260,6 +261,7 @@ export default function Home() {
                     src={product.src}
                     alt={product.title}
                     fill
+                    sizes="(min-width: 1024px) 25vw, (min-width: 768px) 50vw, 100vw"
                     className="object-cover group-hover:scale-110 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent" />
